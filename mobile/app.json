@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "P2P Energy",
+    "slug": "p2p-energy",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "p2penergy",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.p2penergy.app",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Required to communicate with the P2P energy meter via BLE",
+        "NSBluetoothPeripheralUsageDescription": "Required to communicate with the P2P energy meter via BLE"
+      }
+    },
+    "android": {
+      "package": "com.p2penergy.app",
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "modes": ["central"]
+        }
+      ]
+    ]
+  }
+}
