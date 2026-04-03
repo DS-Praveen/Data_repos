@@ -1,0 +1,117 @@
+! ============================================================
+!  IEEE 33-Bus Radial Distribution Test System
+!  12.66 kV, 3-phase, 33 buses, 32 branches
+!  Reference: Baran & Wu, 1989
+! ============================================================
+
+Clear
+
+New Circuit.IEEE33Bus
+~ basekv=12.66  pu=1.0  phases=3  bus1=1  Isc3=10000  Isc1=10000
+
+! ── Line codes (R + jX in Ω per unit length; length=1 → values ARE impedances) ──
+
+! Branch  1: Bus 1 → Bus 2
+New Line.L1   Bus1=1  Bus2=2   Length=1  Units=none  R1=0.0922  X1=0.0477  R0=0.0922  X0=0.0477
+! Branch  2: Bus 2 → Bus 3
+New Line.L2   Bus1=2  Bus2=3   Length=1  Units=none  R1=0.4930  X1=0.2511  R0=0.4930  X0=0.2511
+! Branch  3: Bus 3 → Bus 4
+New Line.L3   Bus1=3  Bus2=4   Length=1  Units=none  R1=0.3660  X1=0.1864  R0=0.3660  X0=0.1864
+! Branch  4: Bus 4 → Bus 5
+New Line.L4   Bus1=4  Bus2=5   Length=1  Units=none  R1=0.3811  X1=0.1941  R0=0.3811  X0=0.1941
+! Branch  5: Bus 5 → Bus 6
+New Line.L5   Bus1=5  Bus2=6   Length=1  Units=none  R1=0.8190  X1=0.7070  R0=0.8190  X0=0.7070
+! Branch  6: Bus 6 → Bus 7
+New Line.L6   Bus1=6  Bus2=7   Length=1  Units=none  R1=0.1872  X1=0.6188  R0=0.1872  X0=0.6188
+! Branch  7: Bus 7 → Bus 8
+New Line.L7   Bus1=7  Bus2=8   Length=1  Units=none  R1=0.7114  X1=0.2351  R0=0.7114  X0=0.2351
+! Branch  8: Bus 8 → Bus 9
+New Line.L8   Bus1=8  Bus2=9   Length=1  Units=none  R1=1.0300  X1=0.7400  R0=1.0300  X0=0.7400
+! Branch  9: Bus 9 → Bus 10
+New Line.L9   Bus1=9  Bus2=10  Length=1  Units=none  R1=1.0440  X1=0.7400  R0=1.0440  X0=0.7400
+! Branch 10: Bus 10 → Bus 11
+New Line.L10  Bus1=10 Bus2=11  Length=1  Units=none  R1=0.1966  X1=0.0650  R0=0.1966  X0=0.0650
+! Branch 11: Bus 11 → Bus 12
+New Line.L11  Bus1=11 Bus2=12  Length=1  Units=none  R1=0.3744  X1=0.1238  R0=0.3744  X0=0.1238
+! Branch 12: Bus 12 → Bus 13
+New Line.L12  Bus1=12 Bus2=13  Length=1  Units=none  R1=1.4680  X1=1.1550  R0=1.4680  X0=1.1550
+! Branch 13: Bus 13 → Bus 14
+New Line.L13  Bus1=13 Bus2=14  Length=1  Units=none  R1=0.5416  X1=0.7129  R0=0.5416  X0=0.7129
+! Branch 14: Bus 14 → Bus 15
+New Line.L14  Bus1=14 Bus2=15  Length=1  Units=none  R1=0.5910  X1=0.5260  R0=0.5910  X0=0.5260
+! Branch 15: Bus 15 → Bus 16
+New Line.L15  Bus1=15 Bus2=16  Length=1  Units=none  R1=0.7463  X1=0.5450  R0=0.7463  X0=0.5450
+! Branch 16: Bus 16 → Bus 17
+New Line.L16  Bus1=16 Bus2=17  Length=1  Units=none  R1=1.2890  X1=1.7210  R0=1.2890  X0=1.7210
+! Branch 17: Bus 17 → Bus 18
+New Line.L17  Bus1=17 Bus2=18  Length=1  Units=none  R1=0.7320  X1=0.5740  R0=0.7320  X0=0.5740
+! Branch 18: Bus 2 → Bus 19
+New Line.L18  Bus1=2  Bus2=19  Length=1  Units=none  R1=0.1640  X1=0.1565  R0=0.1640  X0=0.1565
+! Branch 19: Bus 19 → Bus 20
+New Line.L19  Bus1=19 Bus2=20  Length=1  Units=none  R1=1.5042  X1=1.3554  R0=1.5042  X0=1.3554
+! Branch 20: Bus 20 → Bus 21
+New Line.L20  Bus1=20 Bus2=21  Length=1  Units=none  R1=0.4095  X1=0.4784  R0=0.4095  X0=0.4784
+! Branch 21: Bus 21 → Bus 22
+New Line.L21  Bus1=21 Bus2=22  Length=1  Units=none  R1=0.7089  X1=0.9373  R0=0.7089  X0=0.9373
+! Branch 22: Bus 3 → Bus 23
+New Line.L22  Bus1=3  Bus2=23  Length=1  Units=none  R1=0.4512  X1=0.3083  R0=0.4512  X0=0.3083
+! Branch 23: Bus 23 → Bus 24
+New Line.L23  Bus1=23 Bus2=24  Length=1  Units=none  R1=0.8980  X1=0.7091  R0=0.8980  X0=0.7091
+! Branch 24: Bus 24 → Bus 25
+New Line.L24  Bus1=24 Bus2=25  Length=1  Units=none  R1=0.8960  X1=0.7011  R0=0.8960  X0=0.7011
+! Branch 25: Bus 6 → Bus 26
+New Line.L25  Bus1=6  Bus2=26  Length=1  Units=none  R1=0.2030  X1=0.1034  R0=0.2030  X0=0.1034
+! Branch 26: Bus 26 → Bus 27
+New Line.L26  Bus1=26 Bus2=27  Length=1  Units=none  R1=0.2842  X1=0.1447  R0=0.2842  X0=0.1447
+! Branch 27: Bus 27 → Bus 28
+New Line.L27  Bus1=27 Bus2=28  Length=1  Units=none  R1=1.0590  X1=0.9337  R0=1.0590  X0=0.9337
+! Branch 28: Bus 28 → Bus 29
+New Line.L28  Bus1=28 Bus2=29  Length=1  Units=none  R1=0.8042  X1=0.7006  R0=0.8042  X0=0.7006
+! Branch 29: Bus 29 → Bus 30
+New Line.L29  Bus1=29 Bus2=30  Length=1  Units=none  R1=0.5075  X1=0.2585  R0=0.5075  X0=0.2585
+! Branch 30: Bus 30 → Bus 31
+New Line.L30  Bus1=30 Bus2=31  Length=1  Units=none  R1=0.9744  X1=0.9630  R0=0.9744  X0=0.9630
+! Branch 31: Bus 31 → Bus 32
+New Line.L31  Bus1=31 Bus2=32  Length=1  Units=none  R1=0.3105  X1=0.3619  R0=0.3105  X0=0.3619
+! Branch 32: Bus 32 → Bus 33
+New Line.L32  Bus1=32 Bus2=33  Length=1  Units=none  R1=0.3410  X1=0.5302  R0=0.3410  X0=0.5302
+
+! ── Loads (kW + kVAr at each bus) ─────────────────────────────────────
+! Bus 1 is the substation (slack bus) — no load
+
+New Load.Load2   Bus1=2   Phases=3  kV=12.66  kW=100   kvar=60    Model=1
+New Load.Load3   Bus1=3   Phases=3  kV=12.66  kW=90    kvar=40    Model=1
+New Load.Load4   Bus1=4   Phases=3  kV=12.66  kW=120   kvar=80    Model=1
+New Load.Load5   Bus1=5   Phases=3  kV=12.66  kW=60    kvar=30    Model=1
+New Load.Load6   Bus1=6   Phases=3  kV=12.66  kW=60    kvar=20    Model=1
+New Load.Load7   Bus1=7   Phases=3  kV=12.66  kW=200   kvar=100   Model=1
+New Load.Load8   Bus1=8   Phases=3  kV=12.66  kW=200   kvar=100   Model=1
+New Load.Load9   Bus1=9   Phases=3  kV=12.66  kW=60    kvar=20    Model=1
+New Load.Load10  Bus1=10  Phases=3  kV=12.66  kW=60    kvar=20    Model=1
+New Load.Load11  Bus1=11  Phases=3  kV=12.66  kW=45    kvar=30    Model=1
+New Load.Load12  Bus1=12  Phases=3  kV=12.66  kW=60    kvar=35    Model=1
+New Load.Load13  Bus1=13  Phases=3  kV=12.66  kW=60    kvar=35    Model=1
+New Load.Load14  Bus1=14  Phases=3  kV=12.66  kW=120   kvar=80    Model=1
+New Load.Load15  Bus1=15  Phases=3  kV=12.66  kW=60    kvar=10    Model=1
+New Load.Load16  Bus1=16  Phases=3  kV=12.66  kW=60    kvar=20    Model=1
+New Load.Load17  Bus1=17  Phases=3  kV=12.66  kW=60    kvar=20    Model=1
+New Load.Load18  Bus1=18  Phases=3  kV=12.66  kW=90    kvar=40    Model=1
+New Load.Load19  Bus1=19  Phases=3  kV=12.66  kW=90    kvar=40    Model=1
+New Load.Load20  Bus1=20  Phases=3  kV=12.66  kW=90    kvar=40    Model=1
+New Load.Load21  Bus1=21  Phases=3  kV=12.66  kW=90    kvar=40    Model=1
+New Load.Load22  Bus1=22  Phases=3  kV=12.66  kW=90    kvar=40    Model=1
+New Load.Load23  Bus1=23  Phases=3  kV=12.66  kW=90    kvar=50    Model=1
+New Load.Load24  Bus1=24  Phases=3  kV=12.66  kW=420   kvar=200   Model=1
+New Load.Load25  Bus1=25  Phases=3  kV=12.66  kW=420   kvar=200   Model=1
+New Load.Load26  Bus1=26  Phases=3  kV=12.66  kW=60    kvar=25    Model=1
+New Load.Load27  Bus1=27  Phases=3  kV=12.66  kW=60    kvar=25    Model=1
+New Load.Load28  Bus1=28  Phases=3  kV=12.66  kW=60    kvar=20    Model=1
+New Load.Load29  Bus1=29  Phases=3  kV=12.66  kW=120   kvar=70    Model=1
+New Load.Load30  Bus1=30  Phases=3  kV=12.66  kW=200   kvar=600   Model=1
+New Load.Load31  Bus1=31  Phases=3  kV=12.66  kW=150   kvar=70    Model=1
+New Load.Load32  Bus1=32  Phases=3  kV=12.66  kW=210   kvar=100   Model=1
+New Load.Load33  Bus1=33  Phases=3  kV=12.66  kW=60    kvar=40    Model=1
+
+Set VoltageBases=[12.66]
+CalcVoltageBases
+Solve
